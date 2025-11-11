@@ -1,0 +1,2 @@
+# I-have-android-adb-fastboot-and-rooting-scripts-for-sale
+Hello I have multiple scripts commands for Android-Platform-Tools (ADB fastboot), termux, ect. I can also code any kind of script you want or need, in all formats, including Linux bash, zsh, dnf, windows, .exe and powershell command unrestricted, Mac, so you can run the same scripts and commands on you're Apple computer, And Android message me
